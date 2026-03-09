@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shadow-clear-port"
+version = "1.0.0"
+description = "Kill duplicate processes hogging a TCP port. Singleton guard for servers."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Shadows Company", email = "contact@nakedo.ai" }]
+keywords = ["port", "kill", "singleton", "guard", "process", "duplicate", "server"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Networking",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+shadow-clear-port = "shadow_clear_port:main"
+
+[project.urls]
+Homepage = "https://github.com/nakedo-ai/shadow-clear-port"
+Repository = "https://github.com/nakedo-ai/shadow-clear-port"
